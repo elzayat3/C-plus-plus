@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "3e5a2a7e48edd426",
+            "id": "5bc6067a6187509c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lectures/11-Functor & Lambda.md",
+                "file": "Lectures/12-Threads.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "11-Functor & Lambda"
+              "title": "12-Threads"
             }
           }
         ]
@@ -99,7 +99,8 @@
             "state": {
               "type": "backlink",
               "state": {
-                "collapseAll": false,
+                "file": "Lectures/11-Functor & Lambda.md",
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -185,40 +186,41 @@
       "bases:Create new base": false
     }
   },
-  "active": "3e5a2a7e48edd426",
+  "active": "5bc6067a6187509c",
   "lastOpenFiles": [
-    "Attachments/Pasted image 20261122101828.png",
-    "Attachments/Pasted image 20261121231247.png",
-    "Attachments/Pasted image 20261121231135.png",
-    "Attachments/Pasted image 20261121231116.png",
-    "Attachments/Pasted image 20261121231103.png",
-    "Attachments/Pasted image 20261121231051.png",
-    "Attachments/Pasted image 20261121230743.png",
-    "Lectures/Untitled.md",
+    "Lectures/1-Intro in C++.md",
+    "Lectures/12-Threads.md",
+    "Lectures/13-.md",
+    "Attachments/Pasted image 20261201134227.png",
+    "Attachments/Pasted image 20261201134136.png",
+    "Attachments/Pasted image 20261201133958.png",
+    "Attachments/Pasted image 20261201133927.png",
+    "Attachments/Pasted image 20261201133755.png",
+    "Attachments/Pasted image 20261201133736.png",
+    "Attachments/Pasted image 20261201133429.png",
+    "Attachments/Pasted image 20261201133324.png",
+    "Attachments/Pasted image 20261201132553.png",
+    "Attachments/Pasted image 20261201132226.png",
+    "Session code/Session_12/code1.cpp",
+    "Session code/Session_12",
     "Lectures/11-Functor & Lambda.md",
-    "Attachments/Pasted image 20261121230326.png",
-    "Attachments/Pasted image 20261121225937.png",
-    "Attachments/Pasted image 20261121225921.png",
-    "Attachments/Pasted image 20261121225909.png",
     "Lectures/10-Smart pointer in Code.md",
+    "Lectures/6-Operator Overload.md",
+    "file:/home/elzayat/Downloads/README.md",
+    "Lectures/9-Casting & Smart pointers.md",
+    "Lectures/3-Reference.md",
+    "Lectures/2-Important keywords in C++.md",
+    "Lectures/5-Move constructor.md",
+    "Lectures/8-Inheritance Types.md",
     "Session code/Session_10/code.cpp",
     "Session code/Session_10/code",
     "Session code/Session_10",
     "Session code/New folder",
-    "Lectures/9-Casting & Smart pointers.md",
     "Session code/Session_9/code.cpp",
     "Session code/Session_9",
-    "Lectures/8-Inheritance Types.md",
     "Session code/Session_8/FirstSessionPart/main.cpp",
     "Session code/Session_8/FirstSessionPart",
-    "Session code/Session_8/SecondSessionPart/main.cc",
-    "Session code/Session_8/SecondSessionPart",
     "Lectures/7-Inheritance.md",
-    "Lectures/6-Operator Overload.md",
-    "Lectures/5-Move constructor.md",
-    "Lectures/4-Constructors & initialization list.md",
-    "Lectures/3-Reference.md",
-    "Lectures/2-Important keywords in C++.md",
-    "Lectures/1-Intro in C++.md"
+    "Lectures/4-Constructors & initialization list.md"
   ]
 }

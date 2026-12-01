@@ -144,3 +144,6 @@ we can capture multiple variable
 auto myLambda = [a, &b]()
 ```
 
+
+اللي بيزود الsize بتاع ال  lambda  هو ال capture 
+
