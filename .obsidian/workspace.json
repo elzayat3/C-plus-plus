@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lectures/14-Condition Lock & Return value from thread.md",
+                "file": "Lectures/15-Thread pool.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "14-Condition Lock & Return value from thread"
+              "title": "15-Thread pool"
             }
           }
         ]
@@ -188,21 +188,25 @@
   },
   "active": "5bc6067a6187509c",
   "lastOpenFiles": [
-    "Attachments/Pasted image 20261204002731.png",
-    "Attachments/Pasted image 20261204002642.png",
-    "Attachments/Pasted image 20261204000945.png",
-    "Attachments/Pasted image 20261203235328.png",
-    "Attachments/Pasted image 20261203235241.png",
-    "Attachments/Pasted image 20261203235210.png",
-    "Attachments/Pasted image 20261203234907.png",
-    "Attachments/Pasted image 20261203234822.png",
-    "Attachments/Pasted image 20261203234557.png",
-    "Attachments/Pasted image 20261203143854.png",
-    "Attachments/Pasted image 20261203143829.png",
-    "Lectures/13-CPP Threads & Mutex.md",
+    "Attachments/Pasted image 20261204143829.png",
+    "Attachments/Pasted image 20261204143750.png",
+    "Attachments/Pasted image 20261204143715.png",
+    "Attachments/Pasted image 20261204143637.png",
+    "Attachments/Pasted image 20261204143606.png",
+    "Attachments/Pasted image 20261204143511.png",
+    "Attachments/Pasted image 20261204143452.png",
+    "Attachments/Pasted image 20261204140103.png",
+    "Attachments/Pasted image 20261204135748.png",
+    "Attachments/Pasted image 20261204135553.png",
+    "Attachments/Pasted image 20261204135059.png",
+    "Lectures/15-Thread pool.md",
+    "Session code/Session_15/main.cpp",
+    "Session code/Session_15/example_mutex.c",
+    "Session code/Session_15",
     "Lectures/14-Condition Lock & Return value from thread.md",
-    "Lectures/12-Threads.md",
     "Lectures/1-Intro in C++.md",
+    "Lectures/13-CPP Threads & Mutex.md",
+    "Lectures/12-Threads.md",
     "Session code/Session_12/code1.cpp",
     "Session code/Session_12",
     "Lectures/11-Functor & Lambda.md",
@@ -219,9 +223,6 @@
     "Session code/Session_10",
     "Session code/New folder",
     "Session code/Session_9/code.cpp",
-    "Session code/Session_9",
-    "Session code/Session_8/FirstSessionPart/main.cpp",
-    "Session code/Session_8/FirstSessionPart",
     "Lectures/7-Inheritance.md",
     "Lectures/4-Constructors & initialization list.md"
   ]
