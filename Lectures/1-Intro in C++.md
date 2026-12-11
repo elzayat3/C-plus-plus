@@ -88,7 +88,7 @@ extern "C" {
 
 لو عايز function جوه class تنزل في الsymbol table then flash لازم اعملها call انه تعمل object مش هيكون كفايه وده بيعتمد برضوا على اعدادات الcompiler 
 
-انا ممكن اعمل pointer من الtype بتاع الclass الsize بتاعه هو size الclass 
+انا ممكن اعمل pointer من الtype بتاع الclass الsize بتاعه هو size الpointer
 
 الطريقة انه اخلي pointer to class ينادي الfunction ده كده غلط 
 
