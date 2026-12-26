@@ -14,38 +14,33 @@
 ---
 ## 1-revision
 
-![[Pasted image 20261101133432.png]]
+![[C++ Memory Access Whiteboard Note.png]]
 
-![[Pasted image 20261101133543.png]]
-
-![[Pasted image 20261101133554.png]]
-
-![[Pasted image 20261101133752.png]]
+![[Pasted image 20261226170947.png]]
 
 الiostream دي مكتبه بتتعامل مع stream of characters 
 
 ايه الlibrary اللي بستخدمها علشان ابعت frames GUI اسمها gstream
 
-![[Pasted image 20261101134022.png]]
+![[C++ iostream Library Study Infographic.png]]
 
-هنعرف عن الfile descriptors دي قدام لسه الكلمه اللي بعد concept دي call 
+هنعرف عن الfile descriptors دي قدام لسه 
 
 ## 2-namespace
-
 
 ### 1-Ordinary namespace
 
 في C++، الـ `namespace` لازم تتعرّف في الـ Global Scope أو جوه Namespace تانية، لكن مينفعش تعرّفها جوه Function أو Class.
 
 
-![[Pasted image 20261101134345.png]]
+![[C++ Namespaces Prevent Definition Conflicts.png]]
 
 احنا عايزين كل واحد يشتغل في الscope بتاعه 
 
 
-![[Pasted image 20261101134628.png]]
+![[C++ Namespaces and Scope Resolution.png]]
 
-![[Pasted image 20261101134744.png]]
+![[Pasted image 20261226171850.png]]
 
 ![[Pasted image 20261101135310.png]]
 
@@ -70,10 +65,19 @@
 
 ![[Pasted image 20261102111107.png]]
 
+![[Pasted image 20261226175426.png]]
+
+![[Pasted image 20261226175434.png]]
+
+![[Pasted image 20261226175453.png]]
+
+![[Pasted image 20261226175556.png]]
+
 
 ### 2-Unnamed namespace
 
-![[Pasted image 20261102111221.png]]
+![[Unnamed Namespace_ File Scope Only.png]]
+
 
 ![[Pasted image 20261102111437.png]]
 
@@ -81,7 +85,11 @@
 
 ![[Pasted image 20261102122528.png]]
 
-اللي في سطر رقم 7 متعرفه في file تاني هيطلع error مش هيعرف يكلم جي ولا دي 
+اللي في سطر رقم 7 متعرفه في file تاني هيطلع error مش هيعرف يكلم دي ولا دي 
+
+هو في الحقيقة **شاف اللي جوه الـ** `namespace`**، وشاف اللي بره كمان، وعشان كده حصل Error.**
+
+![[Pasted image 20261220153843.png]]
 
 ![[Pasted image 20261102123040.png]]
 
@@ -100,7 +108,7 @@
 ### 3-Nested namespace
 
 
-![[Pasted image 20261102134246.png]]
+![[Nested Namespaces in C++_ Modularity Guide.png]]
 
 ![[Pasted image 20261102134305.png]]
 
@@ -109,9 +117,9 @@
 ![[Pasted image 20261102134409.png]]
 
 ![[Pasted image 20261102134539.png]]
-
 ![[Pasted image 20261102134600.png]]
 
+ال  batman  مش هعرف اشوفها 
 ![[Pasted image 20261102134633.png]]
 
 
@@ -123,23 +131,26 @@
 بلاش تستخدم using
 
 
-![[Pasted image 20261102133419.png]]
+![[C++ Namespace Keyword Infographic.png]]
 
-![[Pasted image 20261102133432.png]]
+![[Pasted image 20261226190323.png]]
 
-![[Pasted image 20261102133446.png]]
+![[Pasted image 20261226190339.png]]
 
-![[Pasted image 20261102133529.png]]
+![[Pasted image 20261226190425.png]]
+
+![[Pasted image 20261226190004.png]]
+
 
 ![[Pasted image 20261102133610.png]]
 
 ![[Pasted image 20261102133645.png]]
 
-![[Pasted image 20261102134822.png]]
+![[C++ Type Aliases Explained.png]]
 
 طالما typedef بتعمل حاجة شبه دي ليه هنحتاج using ؟ 
 
-![[Pasted image 20261102145552.png]]
+![[C++ Templates and Using Keyword Infographic.png]]
 
 الtemplete هي طريقة للprogramming موجوده في الc++ بس هنفهمها قدام 
 
@@ -149,30 +160,31 @@
 
 الاضافة بتاعت الusing هتوضح اكتر مع الtemplete 
 
-
 ## 4-constexpr keyword
 
-![[Pasted image 20261102150236.png]]
-
-![[Pasted image 20261102150448.png]]
+![[C++ Constants and Buffer Size Guide.png]]
 
 عندك هنا الsize بتاع ال10 هيكون signed int او unsigned لو حطيت الU
 
-![[Pasted image 20261102150710.png]]
+![[Assigning Number Macro to Char Variable.png]]
+
 
 ال10 هنا هتاخد ال4byte كلهم الcompiler هو اللي هيعمل ليها cast ل char ال10 دي هتتحط جوه CPU register هتاخد 4byte
 
 ال10 هتاخد memory في السطر ده بس ممكن يحطها جوه CPU Register او memory لو الCPU Register مش هتكفي انا مش هعرف الcompiler هو اللي هيحدد 
 
-![[Pasted image 20261102151423.png]]
+![[Magic Numbers in C_C++ Infographic.png]]
 
-اول كلمة في الكلام الاحمر control 
+انا بروح احجز على قد ال data اللي عندي على طول مش باخد memory  زيادة
 
 ![[Pasted image 20261102151807.png]]
 
 هيقلك warning 
 
-![[Pasted image 20261102152037.png]]
+![[Pasted image 20261226192750.png]]
+
+
+![[Functions vs Macros_ C_C++ Infographic.png]]
 
 
 الinline فيها مشكلة انها compiler dependent 
@@ -233,6 +245,18 @@ int main() {
 ![[Pasted image 20261102153513.png]]
 
 ![[Pasted image 20261102153529.png]]
+![[Pasted image 20261226193451.png]]
+
+![[Pasted image 20261226193500.png]]
+
+![[Pasted image 20261226193532.png]]
+
+![[Pasted image 20261226193545.png]]
+![[Pasted image 20261226193603.png]]
+
+خد بالك الكلام هنا ينطبق على ال global vars برضوا 
+
+The global variable `x` has a compile-time-known initial value, but it is mutable, so its value cannot be used in a constant expression.
 
 ```c
 constexpr int sum(int x, int y) {
@@ -250,6 +274,8 @@ int main() {
 ![[Pasted image 20261102153717.png]]
 
 ![[Pasted image 20261102153749.png]]
+
+في الحالة دي هتقبل اي حاجه 
 
 ```c++
 constexpr int multiply(int x) {
@@ -326,20 +352,24 @@ int main() {
 
 
 ## 5-Variable Initialization
-![[Pasted image 20261102154948.png]]
 
-![[Pasted image 20261102155258.png]]
+![[C_C++ Initialization and Warning Flags.png]]
 
 ==The GCC flag that turns all warnings into errors is== **`-Werror`**. 
 
 بس دي مشكلة الlinux بالذات مليان warning انا عايز اضرب warning على سطر معين 
 
-![[Pasted image 20261102155445.png]]
+![[Explicit Casting in C and C++.png]]
 
-هنا مفيش warning 
+![[Pasted image 20261226194841.png]]
+
+![[Pasted image 20261226194856.png]]
+
+![[Pasted image 20261226194911.png]]
 
 
-![[Pasted image 20261102155612.png]]
+
+![[C++ Brace Initialization Infographic.png]]
 
 ![[Pasted image 20261102160943.png]]
 
@@ -349,21 +379,24 @@ int main() {
 
 في الassembly كلهم شبه بعض الفكرة بس في اظهار الerror وال warning 
 
+**الخلاصة:** أنت مش بتمنع الـ Casting عمومًا، أنت بتمنع الـ Implicit Narrowing Conversion أثناء الـ Initialization.
+
+علشان تمنع فقدان البيانات 
 
 ## 6-C++ & C
 
 
-![[Pasted image 20261102161503.png]]
+![[__cplusplus Macro Explained_ C_C++ Infographic.png]]
 
 ![[Pasted image 20261102163721.png]]
 
 compile c 
 
-![[Pasted image 20261102163905.png]]
+![[C Linkage and Overloading Explained.png]]
 
 ## 7-Class Implementation
 
-![[Pasted image 20261102164310.png]]
+![[Class Diagram Notes_ Objects and Behaviors.png]]
 
 
 ![[Pasted image 20261102165354.png]]
@@ -374,17 +407,16 @@ compile c
 
 انا عايز اخلي الconst دي مش ثابته مع كل object عايز اشوف حل تكون ثابته مع الobject الواحد لكن مش ثابته مع كل الobjects 
 
-![[Pasted image 20261102170038.png]]
+![[Keep Objects Generic and Reusable.png]]
 
-في الصورة مكتوب the behavior will act wrong 
 
-![[Pasted image 20261102170147.png]]
+![[C++ Constructor Usage Guide.png]]
 
 قصده هنا ب with limitation الشخص اللي كتب الctor هو اداك صلاحيات تكتب على ايه بالظبط 
 
 ![[Pasted image 20261102170314.png]]
 
-اول ما تعمل الparametrize هيحذف الdefault 
+اول ما تعمل الparameterize هيحذف الdefault 
 
 ![[Pasted image 20261102183027.png]]
 
@@ -418,10 +450,21 @@ compile c
 ![[Pasted image 20261102184925.png]]   
 تعمل كده عادي برضوا بس لازم يكون طبعا member موجود فوق 
 
-![[Pasted image 20261102185031.png]]
-
-![[Pasted image 20261102185222.png]]
+![[Handwritten C++ Constructor Notes.png]]
 
 ![[Pasted image 20261102185317.png]]
 
-بس انا هنا بكتب في الspeedLimit مره وحده بس 
+بس انا هنا بكتب في الspeed-limit مره وحده بس 
+
+خلي بالك إن ترتيب التهيئة بيكون حسب ترتيب تعريف الـ Attributes داخل الـ Class، مش ترتيب كتابتهم في الـ Initialization List.
+
+**بيتم حجز مكان الـ Object في الذاكرة أولًا، وبعدها تتنفذ الـ Initialization List، وبعدها جسم الـ Constructor.**
+
+![[Pasted image 20261226203042.png]]
+
+![[Pasted image 20261226203102.png]]
+
+![[Pasted image 20261226203218.png]]
+
+![[Pasted image 20261226203230.png]]
+

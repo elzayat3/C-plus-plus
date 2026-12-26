@@ -198,10 +198,39 @@
 
 مش هتعرف عموما متعملش كده 
 
+![[Pasted image 20261220234742.png]]
+
+![[Pasted image 20261220234801.png]]
 
 
+![[Pasted image 20261220234846.png]]
 
 
+![[Pasted image 20261220235053.png]]
 
+![[Pasted image 20261220235119.png]]
+
+
+![[Pasted image 20261220235317.png]]
+
+
+![[Pasted image 20261220235336.png]]
+
+![[Pasted image 20261220235423.png]]
+
+
+![[Pasted image 20261220235756.png]]
+
+![[Pasted image 20261220235832.png]]
+
+![[Pasted image 20261220235847.png]]
+
+![[Pasted image 20261221001911.png]]
+
+
+![[Pasted image 20261221001922.png]]
+
+
+![[Pasted image 20261221001956.png]]
 
 

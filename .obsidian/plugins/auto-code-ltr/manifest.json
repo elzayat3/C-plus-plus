@@ -1,0 +1,9 @@
+{
+  "id": "auto-code-ltr",
+  "name": "Auto Code LTR",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.0",
+  "description": "Automatically isolates common C++ and Linux tokens in mixed Arabic notes, without changing note text.",
+  "author": "Local custom plugin",
+  "isDesktopOnly": false
+}
