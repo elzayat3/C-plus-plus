@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lectures/2-Important keywords in C++.md",
-                "mode": "preview",
+                "file": "Lectures/3-Reference.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2-Important keywords in C++"
+              "title": "3-Reference"
             }
           }
         ]
@@ -191,18 +191,19 @@
   },
   "active": "5bc6067a6187509c",
   "lastOpenFiles": [
-    "Lectures/1-Intro in C++.md",
+    "Attachments/Rule 3_ Shared Heap Pointer Diagram 1.png",
+    "Attachments/C++ Copy Constructor Chalkboard Diagram.png",
+    "Attachments/Rule 3_ Shared Heap Pointer Diagram.png",
+    "Attachments/Rule 3_ Shared Pointer Memory Diagram 1.png",
+    "Attachments/Rule 3_ Shared Pointer Memory Diagram.png",
+    "Attachments/Rule 0_ Lvalues, Rvalues, and Deep Copy.png",
+    "Attachments/Chalkboard Rule 0_ Lvalues and Deep Copy.png",
+    "Attachments/Pasted image 20261227000558.png",
+    "Attachments/Pasted image 20261227000501.png",
+    "Attachments/C++ Default Arguments Infographic.png",
+    "Attachments/C++ Rvalue Reference Infographic.png",
     "Lectures/2-Important keywords in C++.md",
-    "Attachments/Pasted image 20261226203230.png",
-    "Attachments/Pasted image 20261226203218.png",
-    "Attachments/Pasted image 20261226203102.png",
-    "Attachments/Pasted image 20261226203042.png",
-    "Attachments/Handwritten C++ Constructor Notes.png",
-    "Attachments/Pasted image 20261226202818.png",
-    "Attachments/C++ Constructor Usage Guide.png",
-    "Attachments/Keep Objects Generic and Reusable.png",
-    "Attachments/Class Diagram Notes_ Objects and Behaviors.png",
-    "Attachments/C Linkage and Overloading Explained.png",
+    "Lectures/1-Intro in C++.md",
     "Lectures/13-CPP Threads & Mutex.md",
     "Lectures/8-Inheritance Types.md",
     "Lectures/18-remove reference.md",
