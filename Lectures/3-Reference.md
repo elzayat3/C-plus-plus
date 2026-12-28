@@ -1,5 +1,16 @@
 
 ---
+## Lecture Map
+
+
+1-[[#1-Revision]]
+2-[[#2-Deep & Shallow Copy]]
+3-[[3-Reference]]
+4-[[#4-L & R value]]
+5-[[#5-Double Reference]]
+6-[[#6-Polymorphism]]
+
+---
 
 ## 1-Revision
 
@@ -76,6 +87,15 @@ int &ref; --> error
 ![[C++ Reference to Reference Infographic.png]]
 
 انت هنا مش هتعرف الref ده موجود فين في الmemory 
+
+``` C++
+
+int fun(int&ref)
+{
+	int*ptr=&ref;  // as we say ref is a pointer also so you can see this line as int*ptr=&(*ref)
+
+}
+```
 
 
 ### Reference Rules

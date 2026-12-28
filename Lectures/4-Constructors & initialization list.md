@@ -18,39 +18,39 @@
 
 ## 1-Revision
 
-![[Pasted image 20261104140504.png]]
 
-ال rule of thumb ليها علاقة بالembedded Linux او اي حاجة فيها OS لانه اصلا مفيش HEAP في الembedded العادي 
+![[Hand-Drawn C++ Memory Notes.png]]
 
-![[Pasted image 20261104141108.png]]
+ال rule of thumb ليها علاقة بالembedded Linux او اي حاجة فيها OS لانه اصلا مفيش HEAP في الembedded العادي
 
-![[Pasted image 20261104141226.png]]
+الطبيعي انه الreference  يكون في scope تاني مش نفس الscope لانه ملوش فايدة
 
-الطبيعي انه الreference  يكون في scope تاني مش نفس الscope لانه ملوش فايدة 
+![[C++ Parameter Binding Rules Diagram.png]]
 
-
-![[Pasted image 20261104141522.png]]
-
-![[Pasted image 20261104141724.png]]
-
-ال8 byte دي تدل على الreference لانه زي ما قلنا في الاول والاخر هو pointer وال4byte تدل على الtemp متغير عادي حجز 4byte
+ال8 byte دي تدل على الreference لانه زي ما قلنا في الاول والاخر هو pointer وال4 byte تدل على الtemp متغير عادي حجز 4 byte
 
 الهدف من كل ده انه نحسن الperformance 
 
 ## 2-Constructors
+
+
+![[Pasted image 20261228072244.png]]
+
+بيحذف ال default لما بعمل اي constructor تاني 
 
 ![[Pasted image 20261104142544.png]]
 
 ![[Pasted image 20261104142613.png]]
 
 كده هيضرب error
+![[Pasted image 20261228072430.png]]
 
 
 ![[Pasted image 20261104142720.png]]
 
 دي كده مشكلة كبيرة الobject اتشال من الstack خلاص لكن لسه الm_name موجود في الheap 
 
-![[Pasted image 20261104142858.png]]
+![[C++ Stack and Heap Memory Diagram.png]]
 
 
 ![[Pasted image 20261104142936.png]]
@@ -64,17 +64,15 @@
 
 ![[Pasted image 20261104143505.png]]
 
-كده حصلت مشكلة برضوا طيب ايه اللي حصل ؟
+كده حصلت مشكلة تانية  برضوا طيب ايه اللي حصل ؟
 
 حصلت هنا مشكلة اسمها double delete 
 
-![[Pasted image 20261104143600.png]]
+![[Double Delete Pointer Diagram.png]]
 
 طيب ليه ممنوعه حاجة شبه كده ؟
 
 علشان ممكن يكون فيه data جديدة اتحطت ل pointer تاني مكان الحته اللي انا عملت ليها delete اول مره فلو رحت لعمل delete تاني لنفس الaddress انا كده بمسح حته حد تاني حجز فيها بعد ما انا عملت ليها delete التاني فاكر انه لسه الmemory دي بتاعته 
-
-اللي مكتوب تحت ده data from another thread 
 
 ازاي امنع الdouble delete ؟
 
@@ -82,7 +80,9 @@
 
 ![[Pasted image 20261104144210.png]]
 
-![[Pasted image 20261104144337.png]]
+بس لحد دلوقت مش كفايه ال object   التاني لسه بيشاور على نفس ال memory اللي انا عملت ليها delete لانه لسه بعمل shallow copy في ال  copy constructor 
+
+![[Whiteboard Rules_ Constructors and Heap Pointers.png]]
 
 ![[Pasted image 20261104144546.png]]
 
@@ -118,11 +118,17 @@
 
 ![[Pasted image 20261104160330.png]]
 
-بس هنا اشتغل عادي 
+بس هنا اشتغل عادي هتلاقيه بيختصر ويعمل call for parameterize constructor  على طول 
+
+**الخلاصة:** مش كل Rvalue معناها إن الـ Move Constructor لازم يتنفذ، لأن الـ Copy Elision ممكن يلغي الحاجة للـ Move من الأساس.
+
+![[Pasted image 20261228075523.png]]
+
 
 ![[Pasted image 20261104160543.png]]
 
 ![[Pasted image 20261104160651.png]]
+![[Pasted image 20261228075726.png]]
 
 ![[Pasted image 20261104161039.png]]
 
@@ -135,8 +141,7 @@
 
 اي member في الclass اعمله  ب initializer list
 
-
-![[Pasted image 20261104161614.png]]
+![[C++ Copy Constructor Whiteboard Guide.png]]
 
 ![[Pasted image 20261104161806.png]]
 
@@ -152,26 +157,28 @@
 
 ## 4-Deconstructor 
 
-![[Pasted image 20261104162949.png]]
+![[C++ Destructor Scope Explained.png]]
 
 
 ![[Pasted image 20261104163034.png]]
 
-![[Pasted image 20261104163233.png]]
-
+![[C++ Memory Allocation and Deletion Diagram.png]]
 
 الobject عمره ما هيكون ليه destructor لو هو global 
 
+الـ **Destructor (Dtor)** هيتنادى لما تعمل `delete`، مش لما الـ Pointer يخرج من الـ Scope بتاعه.
+
+لأن فيه فرق بين عمر الـ Pointer وعمر الـ Object اللي بيشاور عليه.
+
+الـ Destructor مرتبط بعمر الـ Object، مش بعمر الـ Pointer اللي بيشاور عليه.
+
 ## 5-Rules of C++
 
+![[Rule of Zero Whiteboard Notes.png]]
 
-![[Pasted image 20261104163723.png]]
+![[Rule of Thumb_ Smart Pointers.png]]
 
-
-![[Pasted image 20261104163823.png]]
-
-![[Pasted image 20261104163924.png]]
-
+![[Rule of Three_ Heap Member Essentials.png]]
 
 ## 6-Member Initialization
 
@@ -179,7 +186,7 @@
 
 انا عايز اجبر اللي بكتب الكود انه ينادي بالطريقة دي 
 
-![[Pasted image 20261104164419.png]]
+![[C++ Notes_ Member Initializer Concept.png]]
 
 
 ![[Pasted image 20261104164503.png]]
@@ -188,16 +195,19 @@
 
 ![[Pasted image 20261104164659.png]]
 
-![[Pasted image 20261104164744.png]]
+![[Handwritten C++ Initializer List Diagram.png]]
 
 الvalue هنا عبارة عن list مش قيمة وحدة بس 
+
+![[Pasted image 20261228185035.png]]
+
+يعني الـ `value` هنا مش قيمة واحدة، ده Object بيمثل مجموعة من القيم.
+
 ![[Pasted image 20261104164827.png]]
 
 كده هياخد size اكبر علشان تبقى عارف بس 
 
 ![[Pasted image 20261105085406.png]]
-
-![[Pasted image 20261104164929.png]]
 
 بس اخدت حماية اكتر 
 
@@ -211,7 +221,7 @@ CTRL + SHIFT + A
 ## 7-Return multiple value
 
 
-![[Pasted image 20261104171341.png]]
+![[C++ std__pair_ Returning Two Values.png]]
 
 ![[Pasted image 20261104171510.png]]
 
@@ -229,10 +239,11 @@ CTRL + SHIFT + A
 
 ده عمل call ل parametrize constructor عادي ليه معملش call ل copy ؟
 
-![[Pasted image 20261105090148.png]]
+![[Copy Constructor and Rvalue Diagram.png]]
 
-![[Pasted image 20261105090448.png]]
+المفروض انه كان يعمل temp object يحط فيه ال ITI47 وهينادي على parameterized constructor وبعدين ياخد ال temp ده يحطه في ال  existing object بال copy ctor 
 
+![[Class String Constructors and Assignments.png]]
 
 دول بيتعملوا default لما بعمل class بلاقيهم موجودين على طول 
 
@@ -248,9 +259,9 @@ CTRL + SHIFT + A
 ![[Pasted image 20261105091044.png]]
 
 
-![[Pasted image 20261105091638.png]]
+![[Constructor Deletion Rules Infographic.png]]
 
-![[Pasted image 20261105092253.png]]
+![[Parameterized Constructor Explained.png]]
 
 انا هنا مش عايز انادي الdefault للname عايز انادي على الparametrize وخلاص 
 
